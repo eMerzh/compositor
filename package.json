@@ -17,7 +17,7 @@
     "@mantine/core": "9.6.1",
     "@mantine/form": "9.7.5",
     "@mantine/hooks": "9.6.1",
-    "@tabler/icons-react": "3.55.0",
+    "@tabler/icons-react": "3.57.0",
     "@turf/turf": "7.4.0",
     "maplibre-gl": "6.21.0",
     "posthog-js": "1.457.11",
