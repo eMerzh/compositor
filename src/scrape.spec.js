@@ -29,7 +29,7 @@ describe("Scrape School fill rate", () => {
       cy.log("Links", links.length)
 
       links.each((_, link) => {
-        const schoolId = `${link.parentElement.previousElementSibling.previousElementSibling.innerText}/${link.parentElement.previousElementSibling.innerText}`
+        const schoolId = `${link.parentElement.previousElementSibling.previousElementSibling.textContent}/${link.parentElement.previousElementSibling.textContent}`
         cy.log(schoolId)
         console.log(schoolId)
         cy.visit(link.href)
@@ -50,12 +50,12 @@ describe("Scrape School fill rate", () => {
               })
               cy.get("#situation_array tr:nth(1) td:not(:first-child)").then(cells => {
                 cells.each((index, cell) => {
-                  results[schoolId][indexYear[index]].declared = cell.innerText
+                  results[schoolId][indexYear[index]].declared = cell.textContent
                 })
               })
               cy.get("#situation_array tr:nth(2) td:not(:first-child)").then(cells => {
                 cells.each((index, cell) => {
-                  results[schoolId][indexYear[index]].received = cell.innerText
+                  results[schoolId][indexYear[index]].received = cell.textContent
                 })
               })
               cy.writeFile("data/fill.json", results)

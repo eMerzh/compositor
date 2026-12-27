@@ -26,11 +26,10 @@ il est actuellement en cours de développement et terriblement incomplet, buggé
   https://www.gallilex.cfwb.be/document/pdf/52613_000.pdf (2024)
   https://gallilex.cfwb.be/sites/default/files/textes-normatifs/2025-07/53501_0000.pdf (2025)
 
-
 - Partenariats pédagogiques : cfwb (17 sept 2024)
   https://inscription.cfwb.be/fileadmin/sites/insc/uploads/Documents_2023-2024/Partenariats_pedagogiques__site.pdf
   https://inscription.cfwb.be/lindice-composite/ => "Partenariats pédagogiques"
-- Immersion : cfwb (17 sept 2024) ==> *liste de 2023?!*
+- Immersion : cfwb (17 sept 2024) ==> _liste de 2023?!_
   https://inscription.cfwb.be/fileadmin/sites/insc/uploads/Documents_2023-2024/Liste_des_ecoles_immersion.xlsx
 
 - Liste des écoles secondaires : cfwb (17 sept 2024)
